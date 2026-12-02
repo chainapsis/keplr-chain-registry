@@ -26,6 +26,12 @@
       "coinMinimalDenom": "ucore",
       "coinDecimals": 6,
       "coinGeckoId": "tx"
+    },
+    {
+      "coinDenom": "USTX",
+      "coinMinimalDenom": "uustx-core1rfxrg75fzuq5hgnnymjgsxj70d9w9cs8xuza7x",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/coreum-mainnet/ustx.png"
     }
   ],
   "feeCurrencies": [
