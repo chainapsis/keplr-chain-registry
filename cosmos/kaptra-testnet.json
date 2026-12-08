@@ -1,0 +1,55 @@
+{
+  "rpc": "https://rpc.kaptra.xyz",
+  "rest": "https://api.kaptra.xyz",
+  "chainId": "kaptra-testnet-1",
+  "chainName": "Kaptra Testnet",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/kaptra-testnet/chain.png",
+  "nodeProvider": {
+    "name": "Kaptra",
+    "email": "contact@kaptra.xyz",
+    "website": "https://kaptra.xyz/"
+  },
+  "bip44": {
+    "coinType": 118
+  },
+  "bech32Config": {
+    "bech32PrefixAccAddr": "kptr",
+    "bech32PrefixAccPub": "kptrpub",
+    "bech32PrefixValAddr": "kptrvaloper",
+    "bech32PrefixValPub": "kptrvaloperpub",
+    "bech32PrefixConsAddr": "kptrvalcons",
+    "bech32PrefixConsPub": "kptrvalconspub"
+  },
+  "currencies": [
+    {
+      "coinDenom": "KPTR",
+      "coinMinimalDenom": "ukptr",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/kaptra-testnet/chain.png"
+    }
+  ],
+  "feeCurrencies": [
+    {
+      "coinDenom": "KPTR",
+      "coinMinimalDenom": "ukptr",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/kaptra-testnet/chain.png",
+      "gasPriceStep": {
+        "low": 0.0025,
+        "average": 0.005,
+        "high": 0.01
+      }
+    }
+  ],
+  "stakeCurrency": {
+    "coinDenom": "KPTR",
+    "coinMinimalDenom": "ukptr",
+    "coinDecimals": 6,
+    "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/kaptra-testnet/chain.png"
+  },
+  "features": [],
+  "isTestnet": true,
+  "explorers": {
+    "txPage": "https://block.kaptra.xyz/tx/{txHash}"
+  }
+}
