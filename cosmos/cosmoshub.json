@@ -67,6 +67,7 @@
     {
       "coinDecimals": 6,
       "coinDenom": "hATOM",
+      "coinGeckoId": "hydro-staked-atom",
       "coinMinimalDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
       "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/cosmoshub/factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom.png"
     },
