@@ -1,5 +1,5 @@
 {
-  "chainId": "axiome-1",
+  "chainId": "axiome-3",
   "chainName": "Axiome",
   "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/axiome/chain.png",
   "rpc": "https://api-chain.axiomechain.org",
