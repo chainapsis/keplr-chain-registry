@@ -42,7 +42,7 @@
       "coinGeckoId": "axiome",
       "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/axiome/uaxm.png",
       "gasPriceStep": {
-        "low": 1,
+        "low": 1.5,
         "average": 1.65,
         "high": 7.4
       }
