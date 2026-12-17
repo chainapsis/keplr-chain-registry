@@ -35,9 +35,9 @@
       "coinDecimals": 6,
       "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/fluentum-testnet/chain.png",
       "gasPriceStep": {
-        "low": 0,
-        "average": 0,
-        "high": 0
+        "low": 0.1,
+        "average": 0.15,
+        "high": 0.2
       }
     }
   ],
