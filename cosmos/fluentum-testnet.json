@@ -1,0 +1,52 @@
+{
+  "chainId": "fluentum-testnet-1",
+  "chainName": "Fluentum Testnet",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/fluentum-testnet/chain.png",
+  "rpc": "https://seed.fluentum.tech",
+  "rest": "https://seed.fluentum.tech",
+  "nodeProvider": {
+    "name": "Fluentum",
+    "email": "info@kogentic.com",
+    "website": "https://fluentum.tech"
+  },
+  "bip44": {
+    "coinType": 118
+  },
+  "bech32Config": {
+    "bech32PrefixAccAddr": "flu",
+    "bech32PrefixAccPub": "flupub",
+    "bech32PrefixValAddr": "fluvaloper",
+    "bech32PrefixValPub": "fluvaloperpub",
+    "bech32PrefixConsAddr": "fluvalcons",
+    "bech32PrefixConsPub": "fluvalconspub"
+  },
+  "currencies": [
+    {
+      "coinDenom": "FLUM",
+      "coinMinimalDenom": "uflumx",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/fluentum-testnet/chain.png"
+    }
+  ],
+  "feeCurrencies": [
+    {
+      "coinDenom": "FLUM",
+      "coinMinimalDenom": "uflumx",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/fluentum-testnet/chain.png",
+      "gasPriceStep": {
+        "low": 0.1,
+        "average": 0.15,
+        "high": 0.2
+      }
+    }
+  ],
+  "stakeCurrency": {
+    "coinDenom": "FLUM",
+    "coinMinimalDenom": "uflumx",
+    "coinDecimals": 6,
+    "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/fluentum-testnet/chain.png"
+  },
+  "features": [],
+  "isTestnet": true
+}
