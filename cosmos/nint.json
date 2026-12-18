@@ -1,0 +1,45 @@
+{
+  "chainId": "nint-1",
+  "chainName": "NINT",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/nint/chain.png",
+  "rpc": "https://nint.ch/rpc",
+  "rest": "https://nint.ch/api",
+  "nodeProvider": {
+    "name": "Natural Intelligence",
+    "email": "genesis@nint.ch",
+    "website": "https://nint.ch"
+  },
+  "bip44": {
+    "coinType": 118
+  },
+  "bech32Config": {
+    "bech32PrefixAccAddr": "nint",
+    "bech32PrefixAccPub": "nintpub",
+    "bech32PrefixValAddr": "nintvaloper",
+    "bech32PrefixValPub": "nintvaloperpub",
+    "bech32PrefixConsAddr": "nintvalcons",
+    "bech32PrefixConsPub": "nintvalconspub"
+  },
+  "currencies": [
+    {
+      "coinDenom": "NINT",
+      "coinMinimalDenom": "unint",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/nint/unint.png"
+    }
+  ],
+  "feeCurrencies": [
+    {
+      "coinDenom": "NINT",
+      "coinMinimalDenom": "unint",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/nint/unint.png",
+      "gasPriceStep": {
+        "low": 0,
+        "average": 0,
+        "high": 0
+      }
+    }
+  ],
+  "features": []
+}
