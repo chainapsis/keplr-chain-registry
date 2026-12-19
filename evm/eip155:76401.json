@@ -1,0 +1,48 @@
+{
+  "rpc": "https://rpc.uselog.xyz",
+  "websocket": "wss://ws.uselog.xyz",
+  "nodeProvider": {
+    "name": "LOG Chain",
+    "email": "muiz.dev.io@gmail.com",
+    "website": "https://uselog.xyz/"
+  },
+  "chainId": "eip155:76401",
+  "chainName": "LOG Chain",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/eip155:76401/chain.png",
+  "bip44": {
+    "coinType": 60
+  },
+  "currencies": [
+    {
+      "coinDenom": "LOG",
+      "coinMinimalDenom": "alog",
+      "coinDecimals": 18,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/eip155:76401/log.png"
+    },
+    {
+      "coinDenom": "WLOG",
+      "coinMinimalDenom": "erc20:0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584",
+      "coinDecimals": 18,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/eip155:76401/erc20/0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584.png"
+    },
+    {
+      "coinDenom": "USDC",
+      "coinMinimalDenom": "erc20:0xdC283faA69626Bd371C18cCD0f60f1714b1790b8",
+      "coinDecimals": 6,
+      "coinGeckoId": "usd-coin",
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/eip155:76401/erc20/0xdC283faA69626Bd371C18cCD0f60f1714b1790b8.png"
+    }
+  ],
+  "feeCurrencies": [
+    {
+      "coinDenom": "LOG",
+      "coinMinimalDenom": "alog",
+      "coinDecimals": 18,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/eip155:76401/log.png"
+    }
+  ],
+  "features": [],
+  "explorers": {
+    "txPage": "https://scan.uselog.xyz/tx/0x{txHash}"
+  }
+}
