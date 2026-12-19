@@ -1,0 +1,76 @@
+{
+  "rpc": "https://cosmos-rpc.uselog.xyz",
+  "rest": "https://api.uselog.xyz",
+  "evm": {
+    "chainId": 76401,
+    "rpc": "https://rpc.uselog.xyz",
+    "websocket": "wss://ws.uselog.xyz"
+  },
+  "chainId": "logchain-1",
+  "chainName": "LOG Chain",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/logchain/chain.png",
+  "nodeProvider": {
+    "name": "LOG Chain",
+    "email": "muiz.dev.io@gmail.com",
+    "website": "https://uselog.xyz/"
+  },
+  "bip44": {
+    "coinType": 60
+  },
+  "bech32Config": {
+    "bech32PrefixAccAddr": "log",
+    "bech32PrefixAccPub": "logpub",
+    "bech32PrefixValAddr": "logvaloper",
+    "bech32PrefixValPub": "logvaloperpub",
+    "bech32PrefixConsAddr": "logvalcons",
+    "bech32PrefixConsPub": "logvalconspub"
+  },
+  "currencies": [
+    {
+      "coinDenom": "LOG",
+      "coinMinimalDenom": "alog",
+      "coinDecimals": 18,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/logchain/log.png"
+    },
+    {
+      "coinDenom": "WLOG",
+      "coinMinimalDenom": "erc20/0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584",
+      "coinDecimals": 18,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/logchain/erc20/0xDEA58ba8D4C6DDdf2795c75aCA45Cf97Df953584.png"
+    },
+    {
+      "coinDenom": "USDC",
+      "coinMinimalDenom": "erc20/0xdC283faA69626Bd371C18cCD0f60f1714b1790b8",
+      "coinDecimals": 6,
+      "coinGeckoId": "usd-coin",
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/logchain/erc20/0xdC283faA69626Bd371C18cCD0f60f1714b1790b8.png"
+    }
+  ],
+  "feeCurrencies": [
+    {
+      "coinDenom": "LOG",
+      "coinMinimalDenom": "alog",
+      "coinDecimals": 18,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/logchain/log.png",
+      "gasPriceStep": {
+        "low": 1500000000,
+        "average": 2500000000,
+        "high": 5000000000
+      }
+    }
+  ],
+  "stakeCurrency": {
+    "coinDenom": "LOG",
+    "coinMinimalDenom": "alog",
+    "coinDecimals": 18,
+    "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/logchain/log.png"
+  },
+  "features": [
+    "eth-address-gen",
+    "eth-key-sign",
+    "eth-secp256k1-cosmos"
+  ],
+  "explorers": {
+    "txPage": "https://cosmos.explorer.uselog.xyz/logchain/tx/{txHash}"
+  }
+}
