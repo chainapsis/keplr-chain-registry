@@ -1,0 +1,51 @@
+{
+  "chainId": "w328-mainnet-1",
+  "chainName": "W328",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/w328-mainnet/chain.png",
+  "rpc": "https://coin.wallet328.com/rpc",
+  "rest": "https://coin.wallet328.com",
+  "nodeProvider": {
+    "name": "Wallet328",
+    "email": "support@wallet328.com",
+    "website": "https://wallet328.com"
+  },
+  "bip44": {
+    "coinType": 118
+  },
+  "bech32Config": {
+    "bech32PrefixAccAddr": "w328",
+    "bech32PrefixAccPub": "w328pub",
+    "bech32PrefixValAddr": "w328valoper",
+    "bech32PrefixValPub": "w328valoperpub",
+    "bech32PrefixConsAddr": "w328valcons",
+    "bech32PrefixConsPub": "w328valconspub"
+  },
+  "currencies": [
+    {
+      "coinDenom": "W328",
+      "coinMinimalDenom": "uw328",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/w328-mainnet/chain.png"
+    }
+  ],
+  "feeCurrencies": [
+    {
+      "coinDenom": "W328",
+      "coinMinimalDenom": "uw328",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/w328-mainnet/chain.png",
+      "gasPriceStep": {
+        "low": 0,
+        "average": 0,
+        "high": 0
+      }
+    }
+  ],
+  "stakeCurrency": {
+    "coinDenom": "W328",
+    "coinMinimalDenom": "uw328",
+    "coinDecimals": 6,
+    "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/w328-mainnet/chain.png"
+  },
+  "features": []
+}
