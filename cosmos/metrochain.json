@@ -1,0 +1,54 @@
+{
+  "chainId": "metrochain-1",
+  "chainName": "M2 Coin",
+  "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/metrochain/chain.png",
+  "rpc": "https://m2coin.org/rpc",
+  "rest": "https://m2coin.org",
+  "nodeProvider": {
+    "name": "M2 Coin",
+    "email": "soporte@m2coin.org",
+    "website": "https://m2coin.org"
+  },
+  "bip44": {
+    "coinType": 118
+  },
+  "bech32Config": {
+    "bech32PrefixAccAddr": "m2",
+    "bech32PrefixAccPub": "m2pub",
+    "bech32PrefixValAddr": "m2valoper",
+    "bech32PrefixValPub": "m2valoperpub",
+    "bech32PrefixConsAddr": "m2valcons",
+    "bech32PrefixConsPub": "m2valconspub"
+  },
+  "currencies": [
+    {
+      "coinDenom": "M2",
+      "coinMinimalDenom": "um2",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/metrochain/chain.png"
+    }
+  ],
+  "feeCurrencies": [
+    {
+      "coinDenom": "M2",
+      "coinMinimalDenom": "um2",
+      "coinDecimals": 6,
+      "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/metrochain/chain.png",
+      "gasPriceStep": {
+        "low": 4,
+        "average": 5,
+        "high": 6
+      }
+    }
+  ],
+  "stakeCurrency": {
+    "coinDenom": "M2",
+    "coinMinimalDenom": "um2",
+    "coinDecimals": 6,
+    "coinImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/metrochain/chain.png"
+  },
+  "features": [],
+  "explorers": {
+    "txPage": "https://m2coin.org/explorador/{txHash}"
+  }
+}
