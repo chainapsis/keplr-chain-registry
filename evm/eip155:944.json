@@ -6,7 +6,7 @@
     "website": "https://numia.xyz"
   },
   "chainId": "eip155:944",
-  "chainName": "ZIGChain EVM",
+  "chainName": "ZIG Chain EVM",
   "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/eip155:944/chain.png",
   "bip44": {
     "coinType": 60
