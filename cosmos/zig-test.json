@@ -1,6 +1,6 @@
 {
   "chainId": "zig-test-2",
-  "chainName": "ZIGChain Testnet",
+  "chainName": "ZIG Chain Testnet",
   "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/zig-test/chain.png",
   "rpc": "https://public-zigchain-testnet-rpc.numia.xyz",
   "rest": "https://public-zigchain-testnet-lcd.numia.xyz",

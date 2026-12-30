@@ -1,6 +1,6 @@
 {
   "chainId": "zigchain-1",
-  "chainName": "ZIGChain",
+  "chainName": "ZIG Chain",
   "chainSymbolImageUrl": "https://raw.githubusercontent.com/chainapsis/keplr-chain-registry/main/images/zigchain/chain.png",
   "rpc": "https://rpc-zigchain.keplr.app",
   "rest": "https://lcd-zigchain.keplr.app",
